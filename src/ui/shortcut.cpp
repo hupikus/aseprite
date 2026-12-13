@@ -137,6 +137,43 @@ const char* scancode_to_string[] = {
   "KEY_CIRCUMFLEX",
   "KEY_COLON2",
   "Kanji",
+  "KEY_NUMPADEQUAL",
+  "KEY_BACKQUOTE",
+  "KEY_SEMICOLON2",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "LEFT_SHIFT",
+  "RIGHT_SHIFT",
+  "LEFT_CTRL",
+  "RIGHT_CTRL",
+  "LEFT_ALT",
+  "RIGHT_ALT",
+  "LEFT_WIN",
+  "RIGHT_WIN",
+  "MENU",
+  "COMMAND",
+  "SCRLOCK",
+  "NUMLOCK",
+  "CAPSLOCK",
+  "F13",
+  "F14",
+  "F15",
+  "F16",
+  "F17",
+  "F18",
+  "F19",
+  "F20",
+  "F21",
+  "F22",
+  "F23",
+  "F24"
 };
 int scancode_to_string_size = sizeof(scancode_to_string) / sizeof(scancode_to_string[0]);
 
@@ -205,11 +242,13 @@ Shortcut::Shortcut(const std::string& str)
       m_unicodeChar = std::tolower(wstr[0]);
       m_scancode = kKeyNil;
     }
-    // F1, F2, ..., F11, F12
+    // F1, F2, ... F11, F12, ... F23, F24
     else if (tok[0] == 'f' && (tok.size() <= 3)) {
       int num = std::strtol(tok.c_str() + 1, nullptr, 10);
       if ((num >= 1) && (num <= 12))
         m_scancode = (KeyScancode)((int)kKeyF1 + num - 1);
+      else if ((num >= 13) && (num <= 24))
+        m_scancode = (KeyScancode)((int)kKeyF13 + num - 13);
     }
     else if ((tok == "escape") || (tok == "esc"))
       m_scancode = kKeyEsc;

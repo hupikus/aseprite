@@ -248,6 +248,18 @@ int from_scancode_to_unicode(KeyScancode scancode)
     0,                // kKeyScrLock
     0,                // kKeyNumLock
     0,                // kKeyCapsLock
+    0xF710,           // kKeyF13
+    0xF711,           // kKeyF14
+    0xF712,           // kKeyF15
+    0xF713,           // kKeyF16
+    0xF714,           // kKeyF17
+    0xF715,           // kKeyF18
+    0xF716,           // kKeyF19
+    0xF717,           // kKeyF20
+    0xF718,           // kKeyF21
+    0xF719,           // kKeyF22
+    0xF71A,           // kKeyF23
+    0xF71B            // kKeyF24
   };
   if (scancode >= 0 && scancode < sizeof(map) / sizeof(map[0]))
     return map[scancode];
