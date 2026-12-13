@@ -148,7 +148,6 @@ const char* scancode_to_string[] = {
   "",
   "",
   "",
-  "",
   "LEFT_SHIFT",
   "RIGHT_SHIFT",
   "LEFT_CTRL",
