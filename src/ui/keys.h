@@ -152,6 +152,7 @@ using os::kKeyYen;
 using os::kKeyZ;
 
 using os::kKeyFirstModifierScancode;
+using os::kKeyLastModifierScancode;
 
 using os::kKeyAlt;
 using os::kKeyAltGr;

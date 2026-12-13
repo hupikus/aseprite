@@ -403,7 +403,9 @@ bool Shortcut::isPressed() const
     return (m_modifiers == pressedModifiers);
 
   // Compare with all pressed scancodes
-  for (int s = int(kKeyNil); s < int(kKeyFirstModifierScancode); ++s) {
+  for (int s = int(kKeyNil); s < int(kKeyScancodes); ++s) {
+    if (s >= int(kKeyFirstModifierScancode) && s <= int(kKeyLastModifierScancode))
+      continue;
     if (sys->isKeyPressed(KeyScancode(s)) &&
         isPressed(pressedModifiers, KeyScancode(s), sys->getUnicodeFromScancode(KeyScancode(s))))
       return true;
@@ -428,7 +430,10 @@ bool Shortcut::isLooselyPressed() const
     return true;
 
   // Compare with all pressed scancodes
-  for (int s = int(kKeyNil); s < int(kKeyFirstModifierScancode); ++s) {
+  for (int s = int(kKeyNil); s < int(kKeyScancodes); ++s) {
+    if (s >= int(kKeyFirstModifierScancode) && s <= int(kKeyLastModifierScancode))
+    continue;
+
     if (sys->isKeyPressed(KeyScancode(s)) && isPressed(m_modifiers, // Use same modifiers (we've
                                                                     // already compared the
                                                                     // modifiers)
