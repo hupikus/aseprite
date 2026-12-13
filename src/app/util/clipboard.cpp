@@ -742,7 +742,7 @@ void Clipboard::paste(Context* ctx, const bool interactive, const gfx::Point* po
               if (!srcLayer->acceptCels() || !dstLayer->acceptCels())
                 continue;
 
-              if (Cel* cel = srcLayer->cel(srcFrame)) {
+              if (srcLayer->cel(srcFrame)) {
                 api.copyCel(srcLayer, srcFrame, dstLayer, dstFrame);
               }
             }
