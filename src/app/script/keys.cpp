@@ -135,7 +135,7 @@ static const char* vkcode_to_code_table[] = {
   "ControlLeft",
   "ControlRight",
   "AltLeft",
-  "AltRight"
+  "AltRight",
   "MetaLeft",
   "MetaRight",
   "ContextMenu",
@@ -143,6 +143,18 @@ static const char* vkcode_to_code_table[] = {
   "ScrollLock",
   "NumLock",
   "CapsLock",
+  "F13", // kKeyF13
+  "F14", // kKeyF14
+  "F15", // kKeyF15
+  "F16", // kKeyF16
+  "F17", // kKeyF17
+  "F18", // kKeyF18
+  "F19", // kKeyF19
+  "F20", // kKeyF20
+  "F21", // kKeyF21
+  "F22", // kKeyF22
+  "F23", // kKeyF23
+  "F24", // kKeyF24
 };
 
 static int vkcode_to_code_table_size = sizeof(vkcode_to_code_table) /

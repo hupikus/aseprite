@@ -263,7 +263,7 @@ bool TextEdit::onKeyDown(const KeyMessage* keymsg)
 
   // Consume all key down of modifiers only, e.g. so the user can
   // press first "Ctrl" key, and then "Ctrl+C" combination.
-  if (scancode >= kKeyFirstModifierScancode)
+  if ((scancode >= kKeyFirstModifierScancode) && (scancode <= kKeyLastModifierScancode))
     return true;
 
   return false;
