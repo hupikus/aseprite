@@ -1,3 +1,12 @@
+# Fork Features
+- Adds "First visible layer" mode to eyedropper
+- Displays active layer in bottom status bar when frame panel is hidden (enable in preferences/experimental)
+- Adds support for keys F13-F24
+- Adds option for maximum brush size in CMake
+
+## Future
+- "Open lasso" tool that only includes selected pixels and insides, only if selection is closed
+
 # Aseprite
 
 [![build](https://github.com/aseprite/aseprite/actions/workflows/build.yml/badge.svg)](https://github.com/aseprite/aseprite/actions/workflows/build.yml)
